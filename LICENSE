@@ -1,0 +1,102 @@
+SpecterLauncher — Proprietary License (All Rights Reserved)
+================================================================
+
+Copyright (c) 2026 specterceo (https://github.com/specterceo/specterlauncher)
+All Rights Reserved.
+
+----------------------------------------------------------------
+РУССКАЯ ВЕРСИЯ (ОФИЦИАЛЬНЫЙ ТЕКСТ)
+----------------------------------------------------------------
+
+1. Право собственности
+Программное обеспечение SpecterLauncher, включая все скомпилированные
+исполняемые файлы, установщики, исходный код, графику, логотипы,
+дизайн интерфейса, тексты, плащи, ресурсы и сопутствующую документацию
+(далее — «ПО»), является исключительной интеллектуальной собственностью
+разработчика specterceo (далее — «Правообладатель»). Все права,
+прямо не предоставленные настоящей лицензией, сохраняются за Правообладателем.
+
+2. Разрешённое использование
+Правообладатель предоставляет пользователю личную, неисключительную,
+непередаваемую, не подлежащую сублицензированию и отзывную лицензию
+на загрузку и запуск официальных сборок ПО с официальной страницы
+https://github.com/specterceo/specterlauncher исключительно для личного
+некоммерческого использования.
+
+3. Строгие ограничения (запрещается без письменного разрешения Правообладателя)
+Ни одно физическое или юридическое лицо, кроме Правообладателя, НЕ имеет права:
+  a) распространять, публиковать, перезаливать, зеркалировать или передавать
+     ПО (целиком или частично) на любых сторонних сайтах, серверах,
+     файлообменниках, торрент-трекерах, в Telegram-каналах, Discord-серверах,
+     репозиториях и сборках;
+  b) продавать, перепродавать, сдавать в аренду, сублицензировать или
+     использовать ПО в коммерческих целях, в том числе в составе платных
+     сборок, серверов или подписок;
+  c) изменять, модифицировать, патчить, перепаковывать, переводить с
+     дальнейшим распространением, объединять с другим ПО или создавать
+     производные работы на основе ПО;
+  d) осуществлять обратную разработку (reverse engineering), декомпиляцию,
+     дизассемблирование, извлечение ресурсов/кода из архивов и бинарников ПО
+     или обход защитных механизмов;
+  e) удалять или изменять уведомления об авторских правах, товарные знаки,
+     логотипы, название «SpecterLauncher» или выдавать ПО за собственную
+     разработку.
+
+4. Упоминание и ссылки
+Разрешается делиться прямой ссылкой на официальную страницу проекта
+https://github.com/specterceo/specterlauncher и публиковать обзоры/видео
+о ПО без перезалива файлов установщика или самого лаунчера.
+
+5. Прекращение действия лицензии
+При любом нарушении условий настоящей лицензии предоставленные права
+прекращаются немедленно и автоматически. Пользователь обязан прекратить
+использование ПО и удалить все имеющиеся копии.
+
+6. Отказ от гарантий
+ПО предоставляется «КАК ЕСТЬ» (AS IS), без каких-либо явных или
+подразумеваемых гарантий. SpecterLauncher не является официальным продуктом
+Minecraft и не одобрен и не связан с Mojang AB или Microsoft Corporation.
+
+----------------------------------------------------------------
+ENGLISH VERSION
+----------------------------------------------------------------
+
+1. Ownership
+SpecterLauncher, including all compiled executables, installers, source code,
+artwork, logos, UI design, capes, assets, and documentation ("Software"),
+is the exclusive intellectual property of specterceo ("Copyright Holder").
+All rights not expressly granted herein are strictly reserved.
+
+2. Permitted Use
+The Copyright Holder grants you a personal, non-exclusive, non-transferable,
+non-sublicensable, revocable license to download and run official builds of
+the Software obtained directly from https://github.com/specterceo/specterlauncher
+solely for personal, non-commercial use.
+
+3. Restrictions
+Except for the Copyright Holder, NO person or entity may, without prior
+express written permission from the Copyright Holder:
+  a) redistribute, re-upload, mirror, host, or share the Software (in whole
+     or in part) on any third-party website, repository, file host, torrent,
+     messenger channel, or modpack bundle;
+  b) sell, resell, rent, lease, sublicense, monetize, or otherwise use the
+     Software for any commercial purpose;
+  c) modify, alter, patch, repackage, fork for redistribution, or create
+     derivative works based on the Software;
+  d) reverse engineer, decompile, disassemble, extract code/assets from
+     packaged binaries, or bypass technical protections;
+  e) remove or alter copyright notices, branding, or trademarks, or present
+     the Software as your own work.
+
+4. Linking
+Sharing direct links to https://github.com/specterceo/specterlauncher and
+creating reviews or videos without re-hosting the binaries is permitted.
+
+5. Termination
+Any breach of these terms automatically terminates your license to use the
+Software, and you must immediately cease use and destroy all copies.
+
+6. Disclaimer
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH
+MOJANG AB OR MICROSOFT CORPORATION.
