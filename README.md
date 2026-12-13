@@ -14,7 +14,7 @@
     </a>
     <img src="https://img.shields.io/badge/Платформа-Windows%2010%2F11%20x64-1E293B?style=for-the-badge&logo=windows" alt="Windows x64" />
     <a href="https://github.com/specterceo/specterlauncher/releases/tag/Specter">
-      <img src="https://img.shields.io/github/downloads/specterceo/specterlauncher/total?label=Скачиваний&color=22C55E&style=for-the-badge" alt="Downloads" />
+      <img src="https://img.shields.io/github/downloads/specterceo/specterlauncher/total?label=Downloads&color=22C55E&style=for-the-badge" alt="Downloads" />
     </a>
     <a href="LICENSE">
       <img src="https://img.shields.io/badge/Лицензия-All%20Rights%20Reserved-EF4444?style=for-the-badge" alt="All Rights Reserved" />
